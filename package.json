@@ -1,0 +1,10 @@
+{
+  "name": "thevar-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "googleapis": "^144.0.0",
+    "nodemailer": "^6.9.15"
+  }
+}
